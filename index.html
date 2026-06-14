@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="bg-top"></div>
+<div class="bg-bottom"></div>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-expand"></i>
+        </div>
+
+        <ul class="menu">
+            <li class="active">
+                <i class="fa-solid fa-grip"></i>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-briefcase"></i>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-column"></i>
+            </li>
+
+            <li>
+                <i class="fa-regular fa-calendar"></i>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-book"></i>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+            </li>
+        </ul>
+
+        <div class="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+        </div>
+
+    </aside>
+
+    <!-- Main Area -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div class="tabs">
+                <h2 class="active-tab">Dashboard</h2>
+                <h2>Statistics</h2>
+            </div>
+
+            <div class="notification">
+                <i class="fa-regular fa-bell"></i>
+                <span></span>
+            </div>
+
+        </header>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+
+            <!-- Budget -->
+            <div class="card budget-card">
+
+                <div class="card-header">
+                    <h3>Total Budget</h3>
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </div>
+
+                <div class="budget-top">
+                    <h1>$15,740</h1>
+                    <div class="growth">
+                        +16.4%
+                        <span>Week</span>
+                    </div>
+                </div>
+
+                <div class="chart">
+                    <svg viewBox="0 0 500 150">
+                        <path
+                            d="M10 90
+                               C70 20,120 140,180 80
+                               S260 20,300 70
+                               S400 10,490 50"
+                            fill="none"
+                            stroke="#3143c7"
+                            stroke-width="4"/>
+                    </svg>
+                </div>
+
+                <div class="filters">
+                    <button>1D</button>
+                    <button class="active">1W</button>
+                    <button>1M</button>
+                    <button>3M</button>
+                    <button>6M</button>
+                    <button>ALL</button>
+                </div>
+
+            </div>
+
+            <!-- Cards -->
+            <div class="card cards-card">
+
+                <div class="card-header">
+                    <h3>Cards</h3>
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </div>
+
+                <div class="cards-row">
+
+                    <div class="add-card">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+
+                    <div class="credit-card mastercard">
+
+                        <div class="card-logo">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <p>Balance</p>
+
+                        <h4>$24,873</h4>
+
+                        <div class="card-number">
+                            •••• 4879
+                        </div>
+
+                    </div>
+
+                    <div class="credit-card visa">
+
+                        <div class="visa-title">
+                            VISA
+                        </div>
+
+                        <p>Balance</p>
+
+                        <h4>$81,329</h4>
+
+                    </div>
+
+                </div>
+
+                <div class="actions">
+
+                    <h4>Actions</h4>
+
+                    <div class="action-icons">
+
+                        <button>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-pen"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Income -->
+            <div class="card income-card">
+
+                <div class="card-header">
+                    <h3>Incomes</h3>
+                    <button class="week-btn">Week</button>
+                </div>
+
+                <div class="amount">
+                    ↑ $38,399
+                </div>
+
+                <div class="bar-chart">
+
+                    <div class="bar h40"></div>
+                    <div class="bar h75"></div>
+                    <div class="bar h70"></div>
+                    <div class="bar h100"></div>
+                    <div class="bar h85"></div>
+
+                </div>
+
+                <div class="days">
+                    <span>M</span>
+                    <span>T</span>
+                    <span>W</span>
+                    <span>T</span>
+                    <span class="active-day">F</span>
+                    <span>S</span>
+                    <span>S</span>
+                </div>
+
+            </div>
+
+            <!-- Spendings -->
+            <div class="card spending-card">
+
+                <div class="card-header">
+                    <h3>Spendings</h3>
+                    <button class="week-btn">Week</button>
+                </div>
+
+                <div class="amount">
+                    ↓ $13,526
+                </div>
+
+                <div class="bar-chart spend">
+
+                    <div class="bar h50"></div>
+                    <div class="bar h48"></div>
+                    <div class="bar h100"></div>
+                    <div class="bar h92"></div>
+                    <div class="bar h25"></div>
+
+                </div>
+
+                <div class="days">
+                    <span>M</span>
+                    <span>T</span>
+                    <span>W</span>
+                    <span>T</span>
+                    <span class="active-day">F</span>
+                    <span>S</span>
+                    <span>S</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Right Panel -->
+    <aside class="profile-panel">
+
+        <div class="profile">
+
+            <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80"
+                alt="profile">
+
+            <h2>Hello, Tom</h2>
+
+            <p>grimes.tom@lang.org</p>
+
+        </div>
+
+        <div class="transactions">
+
+            <h3>Transactions</h3>
+
+            <div class="transaction">
+                <div>
+                    <strong>Payment received</strong>
+                    <p>from Alexander</p>
+                </div>
+                <span>+$250</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Dropbox</strong>
+                    <p>30 min ago</p>
+                </div>
+                <span>-$9.99</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Abstract</strong>
+                    <p>Yesterday</p>
+                </div>
+                <span>-$12</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Ray</strong>
+                    <p>Yesterday</p>
+                </div>
+                <span>-$100</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Invision</strong>
+                    <p>Yesterday</p>
+                </div>
+                <span>-$12.99</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Alexander</strong>
+                    <p>Yesterday</p>
+                </div>
+                <span>-$250</span>
+            </div>
+
+        </div>
+
+    </aside>
+
+</div>
+
+</body>
+</html>
